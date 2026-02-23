@@ -4,7 +4,7 @@ Projeto de automação de testes end-to-end do fluxo de login utilizando Playwri
 
 ## 🚀 Tecnologias
 - Playwright
-- JavaScript
+- TypeScript
 - Node.js
 
 ## ▶️ Como executar o projeto
@@ -13,7 +13,7 @@ Projeto de automação de testes end-to-end do fluxo de login utilizando Playwri
 git clone https://github.com/ryudimay/Teste-login-playwright
 
 ### Instalar dependências
-npm install
+npm init playwright@latest
 
 ### Executar os testes
 npx playwright test
