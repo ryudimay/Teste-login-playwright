@@ -24,3 +24,4 @@ npx playwright test
 
 ## 🎯 Objetivo
 Projeto criado para fins de estudo e prática de automação de testes web.
+
